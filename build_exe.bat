@@ -1,0 +1,1 @@
+python -m PyInstaller --noconfirm --clean --windowed --onefile --name "Playwright_SUNAT_CPE_Downloader" --paths "." --collect-all customtkinter --collect-all playwright --hidden-import src.config --hidden-import src.auth --hidden-import src.sunat_client --hidden-import src.downloader --hidden-import src.logger app.py

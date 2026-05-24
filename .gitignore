@@ -1,0 +1,26 @@
+# Credentials
+.env
+
+# Virtual Environment
+.venv/
+env/
+ENV/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+src/__pycache__/
+
+# PyInstaller / Executable Builds
+build/
+dist/
+*.spec
+Bot_SUNAT_CPE_Downloader/
+
+# Local data / output
+downloads_sunat/
+downloads/
+*.csv
+*.zip
+*.log
